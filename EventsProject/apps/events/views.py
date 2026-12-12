@@ -4,7 +4,7 @@ from rest_framework import generics
 from .models import Event
 from .serializers import EventSerializer
 from drf_spectacular.utils import extend_schema
-from EventsProject.pagination import DefaultPagination
+from core.pagination import DefaultPagination
 
 
 @extend_schema(tags=["Eventos"], summary="Listar eventos")

@@ -28,8 +28,16 @@ SECRET_KEY = 'django-insecure-=*jq$)$h$!1etb1$qz+xuo9@(#@b+m7r$23ldezevo7#2w4%^p
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
+BATCH = 10
+
 ALLOWED_HOSTS = []
 
+LOGGING = {
+    "version": 1,
+    "disable_existing_loggers": False,
+    "handlers": {"console": {"class": "logging.StreamHandler"}},
+    "root": {"handlers": ["console"], "level": "INFO"},
+}
 
 # Application definition
 
@@ -44,12 +52,13 @@ SPECTACULAR_SETTINGS = {
     "TITLE": "Events API",
     "DESCRIPTION": "Gestión de eventos e invitados",
     "VERSION": "1.0.0",
-    "SERVE_INCLUDE_SCHEMA": False,  # quita /schema/ de la lista
+    "SERVE_INCLUDE_SCHEMA": False,
+    "COMPONENT_SPLIT_REQUEST": True,  
 }
 
 INSTALLED_APPS = [
-    'events',
-    'guests',
+    'apps.events',
+    'apps.guests',
     'drf_spectacular',
     'rest_framework',
     'django.contrib.admin',
@@ -70,7 +79,7 @@ MIDDLEWARE = [
     'django.middleware.clickjacking.XFrameOptionsMiddleware',
 ]
 
-ROOT_URLCONF = 'EventsProject.urls'
+ROOT_URLCONF = 'core.urls'
 
 TEMPLATES = [
     {
@@ -87,7 +96,7 @@ TEMPLATES = [
     },
 ]
 
-WSGI_APPLICATION = 'EventsProject.wsgi.application'
+WSGI_APPLICATION = 'core.wsgi.application'
 
 # Database
 # https://docs.djangoproject.com/en/6.1/ref/settings/#databases

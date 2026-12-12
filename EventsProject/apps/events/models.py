@@ -2,7 +2,7 @@ import uuid
 
 from django.core.validators import MinValueValidator
 from django.db import models
-from EventsProject.utils import generate_event_code
+from core.utils import generate_event_code
 
 class Event(models.Model):
     id = models.UUIDField(primary_key=True, default=uuid.uuid4, editable=False)

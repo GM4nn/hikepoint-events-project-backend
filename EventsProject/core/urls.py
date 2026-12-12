@@ -20,8 +20,8 @@ from drf_spectacular.views import SpectacularAPIView, SpectacularSwaggerView
 
 
 api_urls = [
-    path("events/", include("events.urls")),
-    path("", include("guests.urls"))
+    path("events/", include("apps.events.urls")),
+    path("", include("apps.guests.urls"))
 ]
 
 urlpatterns = [

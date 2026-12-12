@@ -1,7 +1,7 @@
 from django.db import models
 from django.core.validators import MinValueValidator
-from EventsProject.utils import generate_code
-from events.models import Event
+from core.utils import generate_code
+from apps.events.models import Event
 import uuid
 
 # Create your models here.
