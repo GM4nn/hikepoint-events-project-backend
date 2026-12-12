@@ -19,3 +19,6 @@ htmlcov/
 .ruff_cache/
 
 docs/
+meta/
+data/
+uv.lock
