@@ -7,4 +7,5 @@ dependencies = [
     "djangorestframework",
     "psycopg[binary]",
     "python-dotenv",
+    "drf_spectacular",
 ]
