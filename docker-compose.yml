@@ -1,0 +1,34 @@
+services:
+  db:
+    image: postgres:18
+    ports:
+      - 5434:5432
+    env_file:
+      - .env
+    networks:
+      - events-network
+    volumes:
+      - db_data:/var/lib/postgresql
+      - ./sample/sql/schema.sql:/docker-entrypoint-initdb.d/01-schema.sql:ro
+      - ./sample/sql/seed.sql:/docker-entrypoint-initdb.d/02-seed.sql:ro
+  api:
+    build:
+      context: .
+      dockerfile: EventsProject/Dockerfile
+    ports:
+      - 8000:8000
+    env_file:
+      - .env
+    depends_on:
+      - db
+    volumes:
+      - ./EventsProject:/app
+    networks:
+      - events-network
+
+networks:
+  events-network:
+    driver: bridge
+
+volumes:
+  db_data:
