@@ -11,6 +11,7 @@ services:
       - db_data:/var/lib/postgresql
       - ./sample/sql/schema.sql:/docker-entrypoint-initdb.d/01-schema.sql:ro
       - ./sample/sql/seed.sql:/docker-entrypoint-initdb.d/02-seed.sql:ro
+
   api:
     build:
       context: .
@@ -23,6 +24,43 @@ services:
       - db
     volumes:
       - ./EventsProject:/app
+    networks:
+      - events-network
+
+  redis:
+    image: redis:8-alpine
+    networks:
+      - events-network
+
+  worker:
+    build:
+      context: .
+      dockerfile: worker/Dockerfile
+    env_file:
+      - .env
+    volumes:
+      - ./worker/app:/app
+    depends_on:
+      - db
+      - redis
+      - api
+
+    networks:
+      - events-network
+
+  garage:
+    image: dxflrs/garage:v2.6.0
+    container_name: garage
+    restart: unless-stopped
+    volumes:
+      - ./garage.toml:/etc/garage.toml:ro
+      - ./meta:/var/lib/garage/meta
+      - ./data:/var/lib/garage/data
+    ports:
+      - "3900:3900" # API S3
+      - "3901:3901" # RPC (comunicación entre nodos)
+      - "3902:3902" # Exposición de buckets como sitios web (opcional)
+      - "127.0.0.1:3903:3903" # API Admin e Interfaz Web integrada
     networks:
       - events-network
 
