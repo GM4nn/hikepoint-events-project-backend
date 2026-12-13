@@ -21,6 +21,7 @@ from drf_spectacular.views import SpectacularAPIView, SpectacularSwaggerView
 
 api_urls = [
     path("events/", include("apps.events.urls")),
+    path("files/", include("apps.files.urls")),
     path("", include("apps.guests.urls"))
 ]
 

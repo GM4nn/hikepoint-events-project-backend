@@ -1,4 +1,5 @@
 import os
+from typing import Any
 import boto3
 
 class S3Storage:
@@ -28,3 +29,16 @@ class S3Storage:
     def download(self, key: str) -> bytes:
         response = self.client.get_object(Bucket=self.bucket, Key=key)
         return response["Body"].read()
+
+    def list_objects(self) -> list[dict[str, Any]]:
+        response: dict[str, Any] = self.client.list_objects_v2(Bucket=self.bucket)
+        contents: list[dict[str, Any]] = response.get("Contents", [])
+
+        return [
+            {
+                "key": obj["Key"],
+                "size": obj["Size"],
+                "last_modified": obj["LastModified"].isoformat(),
+            }
+            for obj in contents
+        ]
