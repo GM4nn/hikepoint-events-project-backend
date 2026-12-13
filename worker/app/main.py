@@ -13,3 +13,5 @@ app = Celery(
     backend=os.environ.get("CELERY_BROKER_URL", "redis://redis:6379/0"),
     include=[f"tasks.{m.name}" for m in pkgutil.iter_modules(tasks.__path__)],
 )
+
+app.conf.worker_concurrency = 1
