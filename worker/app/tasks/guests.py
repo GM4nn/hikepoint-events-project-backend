@@ -1,4 +1,5 @@
 import io
+import json
 import time
 from celery import group, shared_task
 from celery.result import GroupResult
@@ -9,6 +10,7 @@ from repositories.guests import GuestRepository
 from services.database import get_database
 from core.utils import parse_csv_bytes
 from core.guest_parsers import GuestConverter
+from services.app_redis import redis_client
 
 import pandas as pd
 
@@ -63,7 +65,7 @@ def processing_file(self, key, event_code):
     )
 
     group(
-        processing_batch.s(batch, event_id).set(task_id=task_id)
+        processing_batch.s(batch, event_id, self.request.id, len(batchs)).set(task_id=task_id)
         for batch, task_id in zip(batchs, ids)
     ).apply_async()
 
@@ -71,8 +73,10 @@ def processing_file(self, key, event_code):
 
 
 @shared_task(name="guests.processing_batch")
-def processing_batch(rows: list[dict], event_id: str):
+def processing_batch(rows: list[dict], event_id: str, task_id: str, total_batches: int):
     logger.info("[BATCH] PROCESSING BATCH... FROM EVENT %s", event_id)
+
+    channel = f"sse_task_{task_id}"
 
     time.sleep(10)
 
@@ -98,14 +102,15 @@ def processing_batch(rows: list[dict], event_id: str):
 
     db_payload = [{k: v for k, v in item.items() if k != "_row"} for item in valid]
 
+    inserted = []
     session = get_database().session()
     try:
         inserted = GuestRepository(session).bulk_insert(db_payload)
         session.commit()
+        
     except Exception as e:
         session.rollback()
         logger.exception("Error when save a batch %s", e)
-        return
     finally:
         session.close()
 
@@ -120,6 +125,19 @@ def processing_batch(rows: list[dict], event_id: str):
                     "reason": "Nombre o código del invitado duplicado en este evento",
                 }
             )
+
+
+    subscribers = redis_client.publish(channel, json.dumps({
+        "event": "batch_processed",
+        "data": json.dumps({
+            "job_id": task_id,
+            "total_batches": total_batches,
+            "processed_rows": len(rows),
+            "created_rows": len(inserted),
+            "errors": errors,
+        }),
+    }))
+    logger.info("[BATCH] SSE publish channel=%s subscribers=%s", channel, subscribers)
 
     return {
         "processed": len(rows),
