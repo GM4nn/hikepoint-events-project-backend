@@ -32,12 +32,29 @@ services:
     networks:
       - events-network
 
+  sse:
+    image: ghcr.io/tobi-de/sse_relay_server:latest
+    environment:
+      REDIS_URL: redis://redis:6379/0
+      ALLOWED_ORIGINS: http://localhost:3000,http://127.0.0.1:3000
+      LOG_LEVEL: DEBUG
+    ports:
+      - 8001:8001
+    depends_on:
+      - redis
+    networks:
+      - events-network
+
   worker:
     build:
       context: .
       dockerfile: worker/Dockerfile
     env_file:
       - .env
+    environment:
+      REDIS_HOST: redis
+      REDIS_PORT: 6379
+      REDIS_DB: 0
     volumes:
       - ./worker/app:/app
     depends_on:
