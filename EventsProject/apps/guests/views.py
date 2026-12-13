@@ -43,6 +43,8 @@ class GuestFileUploadView(APIView):
     events_repository = EventRepository()
 
     @extend_schema(
+        tags=["Invitados"],
+        summary="Carga masiva de invitados",
         request={
             "multipart/form-data": FileUploadSerializer,
         },
@@ -82,35 +84,4 @@ class GuestFileUploadView(APIView):
         return Response(
             {"task_id": task.id, "filename": file.name, "status": "PENDING"},
             status=status.HTTP_202_ACCEPTED,
-        )
-
-
-class BulkUploadStatusView(APIView):
-    permission_classes = [AllowAny]
-
-    @extend_schema(responses={200: dict})
-    def get(self, request, job_id: str):
-        
-        job = GroupResult.restore(job_id, app=celery_client)
-
-        if job is None:
-            return Response(
-                {"job_id": job_id, "status": "PENDING"},
-                status=status.HTTP_200_OK,
-            )
-
-        results = [r.result for r in job.results if r.successful() and isinstance(r.result, dict)]
-        errors = [err for res in results for err in res.get("rows_errors", [])]
-
-        return Response(
-            {
-                "job_id": job_id,
-                "status": "COMPLETED" if job.ready() else "PROCESSING",
-                "completed_batches": job.completed_count(),
-                "total_batches": len(job),
-                "processed_rows": sum(res.get("processed", BATCH) for res in results),
-                "created_rows": sum(res.get("created", 0) for res in results),
-                "errors": errors,
-            },
-            status=status.HTTP_200_OK,
         )

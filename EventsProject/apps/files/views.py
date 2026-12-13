@@ -9,7 +9,7 @@ from services.s3_storage import S3Storage
 class FileListView(APIView):
     permission_classes = [AllowAny]
 
-    @extend_schema(responses={200: dict})
+    @extend_schema(tags=["Files"], summary="Listar archivos cargados a S3")
     def get(self, request):
         
         storage = S3Storage()
