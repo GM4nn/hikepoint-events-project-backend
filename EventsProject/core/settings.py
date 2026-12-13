@@ -30,7 +30,9 @@ DEBUG = True
 
 BATCH = 10
 
-ALLOWED_HOSTS = []
+SECRET_KEY = os.environ.get("DJANGO_SECRET_KEY", "django_secret_key")
+DEBUG = os.environ.get("DJANGO_DEBUG", "true") == "true"
+ALLOWED_HOSTS = [h for h in os.environ.get("DJANGO_ALLOWED_HOSTS", "").split(",") if h]
 
 LOGGING = {
     "version": 1,

@@ -1,0 +1,68 @@
+name: Desplegar en EKS
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  id-token: write
+  contents: read
+
+concurrency: deploy
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: aws-actions/configure-aws-credentials@v6
+        with:
+          role-to-assume: ${{ vars.AWS_ROLE_ARN }}
+          aws-region: us-east-2
+
+      - name: Construir y subir las imágenes
+        run: |
+          REGISTRY="$(aws sts get-caller-identity --query Account --output text).dkr.ecr.us-east-2.amazonaws.com"
+          aws ecr get-login-password | docker login --username AWS --password-stdin "$REGISTRY"
+
+          echo "API_IMAGE=$REGISTRY/hikepoint-api:$GITHUB_SHA" >> "$GITHUB_ENV"
+          echo "WORKER_IMAGE=$REGISTRY/hikepoint-worker:$GITHUB_SHA" >> "$GITHUB_ENV"
+
+          docker build -f EventsProject/Dockerfile -t "$REGISTRY/hikepoint-api:$GITHUB_SHA" .
+          docker build -f worker/Dockerfile -t "$REGISTRY/hikepoint-worker:$GITHUB_SHA" .
+          docker push "$REGISTRY/hikepoint-api:$GITHUB_SHA"
+          docker push "$REGISTRY/hikepoint-worker:$GITHUB_SHA"
+
+      - name: Variables de los servicios
+        run: |
+          aws eks update-kubeconfig --name hikepoint-cluster --region us-east-2
+          kubectl create secret generic app-env \
+            --from-literal=POSTGRES_HOST=db --from-literal=POSTGRES_PORT=5432 \
+            --from-literal=POSTGRES_DB=hikepoint --from-literal=POSTGRES_USER=hikepoint \
+            --from-literal=POSTGRES_PASSWORD='${{ secrets.DB_PASSWORD }}' \
+            --from-literal=REDIS_HOST=redis --from-literal=REDIS_PORT=6379 \
+            --from-literal=BUCKET_NAME='${{ vars.BUCKET_NAME }}' \
+            --from-literal=BOTO_REGION=us-east-2 \
+            --from-literal=BOTO_URL=https://s3.us-east-2.amazonaws.com \
+            --from-literal=DJANGO_SECRET_KEY='${{ secrets.DJANGO_SECRET_KEY }}' \
+            --from-literal=DJANGO_DEBUG=false --from-literal=DJANGO_ALLOWED_HOSTS='*' \
+            --dry-run=client -o yaml | kubectl apply -f -
+
+      - name: Desplegar
+        run: |
+          aws eks update-kubeconfig --name hikepoint-cluster --region us-east-2
+
+          kubectl create configmap db-sql \
+            --from-file=sample/sql/schema.sql --from-file=sample/sql/seed.sql \
+            --dry-run=client -o yaml | kubectl apply -f -
+
+          sed -e "s|API_IMAGE|$API_IMAGE|" -e "s|WORKER_IMAGE|$WORKER_IMAGE|" \
+              -e "s|MY_IP|${{ vars.ALLOWED_IP }}|g" k8s/app.yaml | kubectl apply -f -
+
+          for d in db redis api worker sse; do
+            kubectl rollout status deployment/$d --timeout=300s
+          done
+
+          kubectl get service api sse

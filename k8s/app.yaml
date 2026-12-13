@@ -1,0 +1,138 @@
+# Cuenta que da a la API y al worker el permiso de S3
+apiVersion: v1
+kind: ServiceAccount
+metadata: { name: hikepoint }
+---
+# Disco para la base de datos
+apiVersion: storage.k8s.io/v1
+kind: StorageClass
+metadata: { name: gp3 }
+provisioner: ebs.csi.aws.com
+parameters: { type: gp3 }
+volumeBindingMode: WaitForFirstConsumer
+---
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata: { name: db-data }
+spec:
+  storageClassName: gp3
+  accessModes: [ReadWriteOnce]
+  resources: { requests: { storage: 5Gi } }
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata: { name: db }
+spec:
+  strategy: { type: Recreate }
+  selector: { matchLabels: { app: db } }
+  template:
+    metadata: { labels: { app: db } }
+    spec:
+      enableServiceLinks: false
+      containers:
+        - name: db
+          image: postgres:18
+          envFrom: [{ secretRef: { name: app-env } }]
+          ports: [{ containerPort: 5432 }]
+          volumeMounts:
+            - { name: data, mountPath: /var/lib/postgresql }
+            - { name: sql, mountPath: /docker-entrypoint-initdb.d }
+      volumes:
+        - { name: data, persistentVolumeClaim: { claimName: db-data } }
+        - { name: sql, configMap: { name: db-sql } }
+---
+apiVersion: v1
+kind: Service
+metadata: { name: db }
+spec:
+  selector: { app: db }
+  ports: [{ port: 5432 }]
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata: { name: redis }
+spec:
+  selector: { matchLabels: { app: redis } }
+  template:
+    metadata: { labels: { app: redis } }
+    spec:
+      enableServiceLinks: false
+      containers:
+        - name: redis
+          image: redis:8-alpine
+          ports: [{ containerPort: 6379 }]
+---
+apiVersion: v1
+kind: Service
+metadata: { name: redis }
+spec:
+  selector: { app: redis }
+  ports: [{ port: 6379 }]
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata: { name: api }
+spec:
+  selector: { matchLabels: { app: api } }
+  template:
+    metadata: { labels: { app: api } }
+    spec:
+      serviceAccountName: hikepoint   # permiso para S3
+      enableServiceLinks: false
+      containers:
+        - name: api
+          image: API_IMAGE
+          command: ["daphne", "-b", "0.0.0.0", "-p", "8000", "core.asgi:application"]
+          envFrom: [{ secretRef: { name: app-env } }]
+          ports: [{ containerPort: 8000 }]
+          readinessProbe: { tcpSocket: { port: 8000 } }
+---
+apiVersion: v1
+kind: Service
+metadata: { name: api }
+spec:
+  type: LoadBalancer
+  loadBalancerSourceRanges: ["MY_IP"]
+  selector: { app: api }
+  ports: [{ port: 8000, targetPort: 8000 }]
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata: { name: worker }
+spec:
+  selector: { matchLabels: { app: worker } }
+  template:
+    metadata: { labels: { app: worker } }
+    spec:
+      serviceAccountName: hikepoint
+      enableServiceLinks: false
+      containers:
+        - name: worker
+          image: WORKER_IMAGE
+          envFrom: [{ secretRef: { name: app-env } }]
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata: { name: sse }
+spec:
+  selector: { matchLabels: { app: sse } }
+  template:
+    metadata: { labels: { app: sse } }
+    spec:
+      enableServiceLinks: false
+      containers:
+        - name: sse
+          image: ghcr.io/tobi-de/sse_relay_server:latest
+          env:
+            - { name: REDIS_URL, value: "redis://redis:6379/0" }
+            - { name: ALLOWED_ORIGINS, value: "http://localhost:3000,http://127.0.0.1:3000" }
+          ports: [{ containerPort: 8001 }]
+---
+apiVersion: v1
+kind: Service
+metadata: { name: sse }
+spec:
+  type: LoadBalancer
+  loadBalancerSourceRanges: ["MY_IP"]
+  selector: { app: sse }
+  ports: [{ port: 8001, targetPort: 8001 }]
