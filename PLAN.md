@@ -29,8 +29,9 @@ LOGICA
 ..
 
 REFERENCIAS
-
-https://dev.to/juan_jose_miranda/simula-s3-localmente-con-localstack-y-docker-compose-536c
+https://garagehq-deuxfleurs-fr.translate.goog/documentation/quick-start/?_x_tr_sl=en&_x_tr_tl=es&_x_tr_hl=es&_x_tr_pto=tc
+https://github.com/Godfrey-Ndungu/file_ingestion_API/blob/develop/user/views.py
+github.com/rob-deutsch/celery-example-django/blob/master/proj/celery.py
 
 COMANDOS:
 docker exec garage /garage key create api-key
