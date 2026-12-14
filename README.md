@@ -23,7 +23,6 @@ Frontend: [hikepoint-events-project-frontend](https://github.com/GM4nn/hikepoint
 git clone https://github.com/GM4nn/hikepoint-events-project-backend.git
 cd hikepoint-events-project-backend
 ```
-
 ### 2. Crear el archivo `.env`
 
 En la raíz del proyecto:
@@ -36,46 +35,35 @@ POSTGRES_DB=hikepoint
 POSTGRES_USER=hikepoint
 POSTGRES_PASSWORD=cambia-esta-clave
 
-# S3 (Garage)
+# S3 (Garage) - claves de ejemplo, solo para desarrollo local
 BOTO_URL=http://garage:3900
 BOTO_REGION=garage
 BUCKET_NAME=hikepoint
-BOTO_ACCESS_KEY=
-BOTO_SECRET_KEY=
+BOTO_ACCESS_KEY=GK1236ac990a07bdc65fa7b8d6
+BOTO_SECRET_KEY=9f236604809fd7aa6e1cff2ac87a6014764265aa3f4eb1c8b609d8e4db9bdb87
 ```
-
-Las dos últimas se llenan en el paso 4.
 
 ### 3. Levantar los servicios
 
 ```bash
-docker compose up --build -d
+make up
 ```
 
-La primera vez, PostgreSQL crea las tablas y carga datos de ejemplo desde `sample/sql/`.
+La primera vez, PostgreSQL crea las tablas y carga datos de ejemplo desde `sample/sql/`. Garage se configura solo: crea el bucket y registra las claves del archivo `.env`.
 
-### 4. Preparar Garage (solo la primera vez)
+### 4. Usar otras claves de Garage (opcional)
 
-Se copia el ID del nodo que muestra este comando:
+Las claves de ejemplo funcionan tal cual. Si se prefiere usar otras, se pueden generar con Garage mediante Docker:
 
 ```bash
-docker exec garage /garage status
+docker exec garage /garage key create mi-llave
 ```
 
-Se crean el espacio, el bucket y la llave, reemplazando `<ID_DEL_NODO>`:
+El comando muestra un **Key ID** y un **Secret key**. Se colocan en `BOTO_ACCESS_KEY` y `BOTO_SECRET_KEY` dentro de `.env`, y se aplica el cambio:
+
 
 ```bash
-docker exec garage /garage layout assign -z dc1 -c 1G <ID_DEL_NODO>
-docker exec garage /garage layout apply --version 1
-docker exec garage /garage bucket create hikepoint
-docker exec garage /garage key create api-key
-docker exec garage /garage bucket allow --read --write --owner hikepoint --key api-key
-```
-
-`key create` muestra un **Key ID** y un **Secret key**. Ambos se colocan en `BOTO_ACCESS_KEY` y `BOTO_SECRET_KEY` dentro de `.env`, y se aplica el cambio:
-
-```bash
-docker compose up -d
+make up
 ```
 
 ### 5. Comprobar
@@ -102,15 +90,6 @@ No hace falta correr migraciones: las tablas las crea `sample/sql/schema.sql`.
 | `make reset` | `docker compose down -v` y `up --build -d` | **Borra la base de datos** y la crea de nuevo |
 
 ## Probar la carga
-
-Eventos incluidos en los datos de ejemplo:
-
-| Evento | `event_code` |
-|---|---|
-| Boda | `BSA20271` |
-| Graduación | `GRAD2027` |
-| XV años | `XVVAL27A` |
-| Corporativo | `CORP2027` |
 
 ```bash
 curl -F "file=@sample/csv/lote_01_boda.csv" -F "event_code=BSA20271" http://localhost:8000/api/guests/

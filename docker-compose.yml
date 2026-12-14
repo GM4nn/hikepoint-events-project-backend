@@ -69,6 +69,11 @@ services:
     image: dxflrs/garage:v2.6.0
     container_name: garage
     restart: unless-stopped
+    command: ["/garage", "server", "--single-node", "--default-bucket"]
+    environment:
+      GARAGE_DEFAULT_ACCESS_KEY: ${BOTO_ACCESS_KEY}
+      GARAGE_DEFAULT_SECRET_KEY: ${BOTO_SECRET_KEY}
+      GARAGE_DEFAULT_BUCKET: ${BUCKET_NAME}
     volumes:
       - ./garage.toml:/etc/garage.toml:ro
       - ./meta:/var/lib/garage/meta
