@@ -2,10 +2,15 @@ import csv
 import io
 
 from django.utils.crypto import get_random_string
-from openpyxl import load_workbook
+from openpyxl import Workbook, load_workbook
 
 CODE_CHARS = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789"
 REQUIRED_HEADERS = ["guest_name", "party_size", "code"]
+TEMPLATE_HEADERS = [
+    "guest_name", "label", "is_graduate", "party_size",
+    "code", "rsvp_status", "ticket_status", "sale_price",
+]
+TEMPLATE_EXAMPLE = ["Familia Ejemplo", "Familia", "false", "4", "EJEMPLO-0001", "PENDING", "PENDING", ""]
 
 
 def generate_event_code():
@@ -64,3 +69,18 @@ def _read_xlsx(content: bytes) -> tuple[list[str], bool] | None:
         return None
 
     return headers, has_rows
+
+def build_guest_template() -> str:
+    workbook = Workbook()
+    sheet = workbook.active
+    sheet.title = "Invitados"
+    
+    sheet.append(TEMPLATE_HEADERS)
+    sheet.append(TEMPLATE_EXAMPLE)
+
+    for column in sheet.columns:
+        sheet.column_dimensions[column[0].column_letter].width = 18
+
+    output = io.BytesIO()
+    workbook.save(output)
+    return output.getvalue()
