@@ -8,7 +8,7 @@ from core. constants import BATCH
 from services.s3_storage import S3Storage
 from repositories.guests import GuestRepository
 from services.database import get_database
-from core.utils import parse_csv_bytes
+from core.utils import generate_code, parse_csv_bytes
 from core.guest_parsers import GuestConverter
 from services.app_redis import redis_client
 
@@ -100,32 +100,53 @@ def processing_batch(rows: list[dict], event_id: str, task_id: str, total_batche
             clean_row["_row"] = row["_row"]
             valid.append(clean_row)
 
-    db_payload = [{k: v for k, v in item.items() if k != "_row"} for item in valid]
+    not_guest_fields = {"_row", "ticket_status", "sale_price"}
+    db_payload = [
+        {k: v for k, v in item.items() if k not in not_guest_fields}
+        for item in valid
+    ]
 
-    inserted = []
+    inserted = set()
+    created_tickets = 0
+    failed = False
     session = get_database().session()
+
     try:
-        inserted = GuestRepository(session).bulk_insert(db_payload)
+        repository = GuestRepository(session)
+        inserted = repository.bulk_insert(db_payload)
+
+        #  One ticket for each guests if inserted
+        created_tickets = repository.bulk_insert_tickets([
+            {
+                "guest_id": item["id"],
+                "number_of_seats": item["party_size"],
+                "ticket_code": generate_code(),
+                "ticket_status": item["ticket_status"],
+                "sale_price": item["sale_price"],
+            }
+            for item in valid
+            if item["id"] in inserted
+        ])
         session.commit()
-        
+
     except Exception as e:
         session.rollback()
+        inserted, created_tickets, failed = set(), 0, True
         logger.exception("Error when save a batch %s", e)
     finally:
         session.close()
 
-    logger.info("[BATCH] PROCESSING DUPLICATE ROWS ... FROM EVENT %s", event_id)
+    reason = (
+        "No se pudo guardar en la base de datos"
+        if failed
+        else "Nombre o código del invitado duplicado en este evento"
+    )
 
     for row in valid:
         if row["id"] not in inserted:
             errors.append(
-                {
-                    "row": row["_row"],
-                    "name": row["guest_name"],
-                    "reason": "Nombre o código del invitado duplicado en este evento",
-                }
+                {"row": row["_row"], "name": row["guest_name"], "reason": reason}
             )
-
 
     subscribers = redis_client.publish(channel, json.dumps({
         "event": "batch_processed",
@@ -134,6 +155,7 @@ def processing_batch(rows: list[dict], event_id: str, task_id: str, total_batche
             "total_batches": total_batches,
             "processed_rows": len(rows),
             "created_rows": len(inserted),
+            "created_tickets": created_tickets,
             "errors": errors,
         }),
     }))
@@ -143,4 +165,5 @@ def processing_batch(rows: list[dict], event_id: str, task_id: str, total_batche
         "processed": len(rows),
         "rows_errors": errors,
         "created": len(inserted),
+        "created_tickets": created_tickets,
     }

@@ -1,8 +1,8 @@
 from sqlalchemy import func, select
 from sqlalchemy.dialects.postgresql import insert
 from sqlalchemy.orm import Session
-
-from core.models import Event, Guest
+from core.models import Event, Guest, GuestTicket
+import uuid
 
 
 class GuestRepository:
@@ -29,3 +29,14 @@ class GuestRepository:
             .returning(Guest.id)
         )
         return set(self.session.scalars(query).all())
+
+    def bulk_insert_tickets(self, values: list[dict]) -> int:
+
+        if not values:
+            return 0
+
+        query = insert(GuestTicket).values(
+            [{**value, "ticket_id": uuid.uuid4(), "updated_at": func.now()} for value in values]
+        )
+        self.session.execute(query)
+        return len(values)

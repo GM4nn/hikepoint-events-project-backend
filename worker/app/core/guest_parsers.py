@@ -1,5 +1,6 @@
 import uuid
 from typing import Any
+from decimal import Decimal, InvalidOperation
 
 
 class GuestConverter:
@@ -32,6 +33,10 @@ class GuestConverter:
         if rsvp not in self.VALID_RSVP:
             rsvp = "PENDING"
 
+        sale_price, price_error = self._parse_sale_price(row.get("sale_price"))
+        if price_error:
+            return None, price_error
+
         return {
             "id": uuid.uuid4(),
             "guest_name": guest_name,
@@ -41,6 +46,8 @@ class GuestConverter:
             "code": code,
             "rsvp_status": rsvp,
             "event_id": event_uuid,
+            "ticket_status": (self._to_str(row.get("ticket_status")) or "PENDING").upper(),
+            "sale_price": sale_price,
         }, None
 
     def _parse_party_size(self, value: Any) -> tuple[int, str | None]:
@@ -70,3 +77,21 @@ class GuestConverter:
             return None
         text: str = str(value).strip()
         return text if text and text.lower() != "nan" else None
+
+    def _parse_sale_price(self, value: Any) -> tuple[Decimal | None, str | None]:
+        text: str | None = self._to_str(value)
+        if text is None:
+            return None, None
+
+        error = "sale_price debe ser un número de 0 o más"
+        
+        try:
+            price = Decimal(text)
+        
+        except InvalidOperation:
+            return None, error
+
+        if not price.is_finite() or price < 0:
+            return None, error
+        
+        return price, None

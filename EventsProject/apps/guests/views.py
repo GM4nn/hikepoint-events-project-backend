@@ -24,17 +24,25 @@ logger = logging.getLogger(__name__)
 class GuestListView(generics.ListAPIView):
     serializer_class = GuestSerializer
     pagination_class = DefaultPagination
-
+    
     def get_queryset(self):
-        return Guest.objects.filter(event_id=self.kwargs["event_id"])
+        return (
+            Guest.objects.filter(event_id=self.kwargs["event_id"])
+            .prefetch_related("tickets")
+            .order_by("-created_at", "id")
+        )
 
 @extend_schema(tags=["Invitados"], summary="Detalle de un invitado")
 class GuestDetailView(generics.RetrieveAPIView):
     serializer_class = GuestSerializer
 
     def get_queryset(self):
-        return Guest.objects.filter(event_id=self.kwargs["event_id"], )
-
+        return (
+            Guest.objects.filter(event_id=self.kwargs["event_id"])
+            .prefetch_related("tickets")
+            .order_by("-created_at", "id")
+        )
+        
 
 class GuestFileUploadView(APIView):
     permission_classes = [AllowAny]
