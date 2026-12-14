@@ -26,7 +26,7 @@ class GuestSerializer(serializers.ModelSerializer):
 
 class FileUploadSerializer(serializers.Serializer):
     file = serializers.FileField(
-        validators=[FileExtensionValidator(allowed_extensions=["csv"])]
+        validators=[FileExtensionValidator(allowed_extensions=["csv","xlsx"])]
     )
     event_code = serializers.CharField(max_length=8)
 
@@ -42,5 +42,5 @@ class FileUploadSerializer(serializers.Serializer):
 
         if error:
             raise serializers.ValidationError(error)
-            
+
         return value
