@@ -76,7 +76,7 @@ def processing_batch(rows: list[dict], event_id: str, task_id: str, total_batche
     valid = []
 
     for row in rows:
-        row.setdefault("event_id", event_id)
+        row["event_id"] = event_id
         clean_row, reason = converter.convert(row)
 
         if reason:
