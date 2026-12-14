@@ -1,61 +1,61 @@
-guest_name,label,is_graduate,party_size,code,rsvp_status,event_id
-Familia Lozano Ortiz,Padrinos,false,4,XV-G0101,CONFIRMED,11111111-1111-4111-8111-111111111103
-Regina Méndez Soto,Amigas Colegio,false,1,XV-G0102,CONFIRMED,11111111-1111-4111-8111-111111111103
-Sebastián Díaz Ruiz,Chambelanes,false,1,XV-G0103,CONFIRMED,11111111-1111-4111-8111-111111111103
-Familia Pacheco Gil,Tíos,false,5,XV-G0104,PENDING,11111111-1111-4111-8111-111111111103
-Sofía Bernal Rojas,Amigas Academia,false,2,XV-G0105,CONFIRMED,11111111-1111-4111-8111-111111111103
-Diego León Domínguez,Chambelanes,false,1,XV-G0106,DECLINED,11111111-1111-4111-8111-111111111103
-Familia Salgado Mora,Familia Mamá,false,4,XV-G0107,CONFIRMED,11111111-1111-4111-8111-111111111103
-Fernanda Castro Peña,Primos,false,3,XV-G0108,PENDING,11111111-1111-4111-8111-111111111103
-Mateo Estrada Vargas,Chambelanes,false,1,XV-G0109,CONFIRMED,11111111-1111-4111-8111-111111111103
-Familia Ibarra Silva,Padrinos,false,4,XV-G0110,CONFIRMED,11111111-1111-4111-8111-111111111103
-Beatriz Zúñiga Cabrera,Amigas Colegio,false,1,XV-G1001,CONFIRMED,11111111-1111-4111-8111-111111111103
-Karina Urbina Gallardo,Chambelanes,false,1,XV-G1002,CONFIRMED,11111111-1111-4111-8111-111111111103
-Familia Téllez Urbina,Tíos,false,5,XV-G1003,CONFIRMED,11111111-1111-4111-8111-111111111103
-Kevin Zúñiga Lugo,Chambelanes,false,1,XV-G1004,CONFIRMED,11111111-1111-4111-8111-111111111103
-Gerardo Juárez Guerrero,Amigas Colegio,false,1,XV-G1005,PENDING,11111111-1111-4111-8111-111111111103
-Adrián Duarte Rangel,Chambelanes,false,1,XV-G1006,PENDING,11111111-1111-4111-8111-111111111103
-Tania Arellano Valencia,Primos,false,3,XV-G1007,PENDING,11111111-1111-4111-8111-111111111103
-Kevin Macías Quintero,Primos,false,2,XV-G1008,CONFIRMED,11111111-1111-4111-8111-111111111103
-Leticia Barrera Duarte,Primos,false,2,XV-G1009,CONFIRMED,11111111-1111-4111-8111-111111111103
-Familia Aguirre Zúñiga,Padrinos,false,2,XV-G1010,CONFIRMED,11111111-1111-4111-8111-111111111103
-Tania Orozco Valencia,Amigas Colegio,false,1,XV-G1011,PENDING,11111111-1111-4111-8111-111111111103
-Eduardo Noriega Urbina,Amigas Colegio,false,1,XV-G1012,PENDING,11111111-1111-4111-8111-111111111103
-Familia Ponce Aguirre,Tíos,false,4,XV-G1013,PENDING,11111111-1111-4111-8111-111111111103
-Familia Figueroa Guerrero,Tíos,false,3,XV-G1014,CONFIRMED,11111111-1111-4111-8111-111111111103
-Familia Rangel Palacios,Padrinos,false,2,XV-G1015,CONFIRMED,11111111-1111-4111-8111-111111111103
-Samuel Delgado Sandoval,Chambelanes,false,1,XV-G1016,PENDING,11111111-1111-4111-8111-111111111103
-Tania Rangel Tapia,Primos,false,2,XV-G1017,CONFIRMED,11111111-1111-4111-8111-111111111103
-Ramiro Aguirre Lara,Primos,false,2,XV-G1018,PENDING,11111111-1111-4111-8111-111111111103
-Manuel Lara Valdés,Amigas Colegio,false,1,XV-G1019,CONFIRMED,11111111-1111-4111-8111-111111111103
-Gustavo Cervantes Ponce,Amigas Colegio,false,1,XV-G1020,PENDING,11111111-1111-4111-8111-111111111103
-Familia Barrera Franco,Padrinos,false,2,XV-G1021,CONFIRMED,11111111-1111-4111-8111-111111111103
-Rebeca Olvera Duarte,Chambelanes,false,1,XV-G1022,CONFIRMED,11111111-1111-4111-8111-111111111103
-Beatriz Juárez Cabrera,Amigas Colegio,false,1,XV-G1023,CONFIRMED,11111111-1111-4111-8111-111111111103
-Beatriz Arellano Juárez,Amigas Colegio,false,1,XV-G1024,CONFIRMED,11111111-1111-4111-8111-111111111103
-Familia Escobar Cabrera,Padrinos,false,2,XV-G1025,PENDING,11111111-1111-4111-8111-111111111103
-Ulises Nieto Ponce,Chambelanes,false,1,XV-G1026,PENDING,11111111-1111-4111-8111-111111111103
-Familia Gallardo Quintero,Tíos,false,3,XV-G1027,CONFIRMED,11111111-1111-4111-8111-111111111103
-Familia Tapia Lugo,Padrinos,false,2,XV-G1028,CONFIRMED,11111111-1111-4111-8111-111111111103
-Ximena Tapia Valdés,Amigas Colegio,false,1,XV-G1029,CONFIRMED,11111111-1111-4111-8111-111111111103
-Daniela Rangel Tapia,Chambelanes,false,1,XV-G1030,DECLINED,11111111-1111-4111-8111-111111111103
-Tomás Noriega Lugo,Primos,false,2,XV-G1031,PENDING,11111111-1111-4111-8111-111111111103
-Familia Franco Orozco,Padrinos,false,2,XV-G1032,CONFIRMED,11111111-1111-4111-8111-111111111103
-Familia Ponce Serrano,Padrinos,false,2,XV-G1033,PENDING,11111111-1111-4111-8111-111111111103
-Familia Serrano Tapia,Padrinos,false,2,XV-G1034,CONFIRMED,11111111-1111-4111-8111-111111111103
-Daniela Nieto Tapia,Primos,false,2,XV-G1035,CONFIRMED,11111111-1111-4111-8111-111111111103
-Familia Macías Maldonado,Padrinos,false,4,XV-G1036,CONFIRMED,11111111-1111-4111-8111-111111111103
-Kevin Rangel Serrano,Primos,false,3,XV-G1037,PENDING,11111111-1111-4111-8111-111111111103
-Helena Macías Lara,Amigas Colegio,false,1,XV-G1038,CONFIRMED,11111111-1111-4111-8111-111111111103
-Yolanda Gallardo Valdés,Primos,false,2,XV-G1039,CONFIRMED,11111111-1111-4111-8111-111111111103
-Familia Figueroa Franco,Tíos,false,5,XV-G1040,CONFIRMED,11111111-1111-4111-8111-111111111103
-Dulce Urbina Rangel,Amigas Colegio,false,1,XV-G1041,CONFIRMED,11111111-1111-4111-8111-111111111103
-Leonardo Huerta Ibáñez,Amigas Colegio,false,1,XV-G1042,CONFIRMED,11111111-1111-4111-8111-111111111103
-Emiliano Orozco Juárez,Chambelanes,false,1,XV-G1043,CONFIRMED,11111111-1111-4111-8111-111111111103
-Familia Rangel Téllez,Tíos,false,3,XV-G1044,CONFIRMED,11111111-1111-4111-8111-111111111103
-Familia Quintero Noriega,Tíos,false,3,XV-G1045,CONFIRMED,11111111-1111-4111-8111-111111111103
-Vicente Juárez Quintero,Primos,false,3,XV-G1046,CONFIRMED,11111111-1111-4111-8111-111111111103
-Gerardo Nieto Rangel,Chambelanes,false,1,XV-G1047,DECLINED,11111111-1111-4111-8111-111111111103
-Familia Nieto Cervantes,Padrinos,false,2,XV-G1048,DECLINED,11111111-1111-4111-8111-111111111103
-Susana Urbina Franco,Chambelanes,false,1,XV-G1049,CONFIRMED,11111111-1111-4111-8111-111111111103
-Familia Sandoval Olvera,Padrinos,false,4,XV-G1050,CONFIRMED,11111111-1111-4111-8111-111111111103
+guest_name,label,is_graduate,party_size,code,rsvp_status
+Familia Lozano Ortiz,Padrinos,false,4,XV-G0101,CONFIRMED
+Regina Méndez Soto,Amigas Colegio,false,1,XV-G0102,CONFIRMED
+Sebastián Díaz Ruiz,Chambelanes,false,1,XV-G0103,CONFIRMED
+Familia Pacheco Gil,Tíos,false,5,XV-G0104,PENDING
+Sofía Bernal Rojas,Amigas Academia,false,2,XV-G0105,CONFIRMED
+Diego León Domínguez,Chambelanes,false,1,XV-G0106,DECLINED
+Familia Salgado Mora,Familia Mamá,false,4,XV-G0107,CONFIRMED
+Fernanda Castro Peña,Primos,false,3,XV-G0108,PENDING
+Mateo Estrada Vargas,Chambelanes,false,1,XV-G0109,CONFIRMED
+Familia Ibarra Silva,Padrinos,false,4,XV-G0110,CONFIRMED
+Beatriz Zúñiga Cabrera,Amigas Colegio,false,1,XV-G1001,CONFIRMED
+Karina Urbina Gallardo,Chambelanes,false,1,XV-G1002,CONFIRMED
+Familia Téllez Urbina,Tíos,false,5,XV-G1003,CONFIRMED
+Kevin Zúñiga Lugo,Chambelanes,false,1,XV-G1004,CONFIRMED
+Gerardo Juárez Guerrero,Amigas Colegio,false,1,XV-G1005,PENDING
+Adrián Duarte Rangel,Chambelanes,false,1,XV-G1006,PENDING
+Tania Arellano Valencia,Primos,false,3,XV-G1007,PENDING
+Kevin Macías Quintero,Primos,false,2,XV-G1008,CONFIRMED
+Leticia Barrera Duarte,Primos,false,2,XV-G1009,CONFIRMED
+Familia Aguirre Zúñiga,Padrinos,false,2,XV-G1010,CONFIRMED
+Tania Orozco Valencia,Amigas Colegio,false,1,XV-G1011,PENDING
+Eduardo Noriega Urbina,Amigas Colegio,false,1,XV-G1012,PENDING
+Familia Ponce Aguirre,Tíos,false,4,XV-G1013,PENDING
+Familia Figueroa Guerrero,Tíos,false,3,XV-G1014,CONFIRMED
+Familia Rangel Palacios,Padrinos,false,2,XV-G1015,CONFIRMED
+Samuel Delgado Sandoval,Chambelanes,false,1,XV-G1016,PENDING
+Tania Rangel Tapia,Primos,false,2,XV-G1017,CONFIRMED
+Ramiro Aguirre Lara,Primos,false,2,XV-G1018,PENDING
+Manuel Lara Valdés,Amigas Colegio,false,1,XV-G1019,CONFIRMED
+Gustavo Cervantes Ponce,Amigas Colegio,false,1,XV-G1020,PENDING
+Familia Barrera Franco,Padrinos,false,2,XV-G1021,CONFIRMED
+Rebeca Olvera Duarte,Chambelanes,false,1,XV-G1022,CONFIRMED
+Beatriz Juárez Cabrera,Amigas Colegio,false,1,XV-G1023,CONFIRMED
+Beatriz Arellano Juárez,Amigas Colegio,false,1,XV-G1024,CONFIRMED
+Familia Escobar Cabrera,Padrinos,false,2,XV-G1025,PENDING
+Ulises Nieto Ponce,Chambelanes,false,1,XV-G1026,PENDING
+Familia Gallardo Quintero,Tíos,false,3,XV-G1027,CONFIRMED
+Familia Tapia Lugo,Padrinos,false,2,XV-G1028,CONFIRMED
+Ximena Tapia Valdés,Amigas Colegio,false,1,XV-G1029,CONFIRMED
+Daniela Rangel Tapia,Chambelanes,false,1,XV-G1030,DECLINED
+Tomás Noriega Lugo,Primos,false,2,XV-G1031,PENDING
+Familia Franco Orozco,Padrinos,false,2,XV-G1032,CONFIRMED
+Familia Ponce Serrano,Padrinos,false,2,XV-G1033,PENDING
+Familia Serrano Tapia,Padrinos,false,2,XV-G1034,CONFIRMED
+Daniela Nieto Tapia,Primos,false,2,XV-G1035,CONFIRMED
+Familia Macías Maldonado,Padrinos,false,4,XV-G1036,CONFIRMED
+Kevin Rangel Serrano,Primos,false,3,XV-G1037,PENDING
+Helena Macías Lara,Amigas Colegio,false,1,XV-G1038,CONFIRMED
+Yolanda Gallardo Valdés,Primos,false,2,XV-G1039,CONFIRMED
+Familia Figueroa Franco,Tíos,false,5,XV-G1040,CONFIRMED
+Dulce Urbina Rangel,Amigas Colegio,false,1,XV-G1041,CONFIRMED
+Leonardo Huerta Ibáñez,Amigas Colegio,false,1,XV-G1042,CONFIRMED
+Emiliano Orozco Juárez,Chambelanes,false,1,XV-G1043,CONFIRMED
+Familia Rangel Téllez,Tíos,false,3,XV-G1044,CONFIRMED
+Familia Quintero Noriega,Tíos,false,3,XV-G1045,CONFIRMED
+Vicente Juárez Quintero,Primos,false,3,XV-G1046,CONFIRMED
+Gerardo Nieto Rangel,Chambelanes,false,1,XV-G1047,DECLINED
+Familia Nieto Cervantes,Padrinos,false,2,XV-G1048,DECLINED
+Susana Urbina Franco,Chambelanes,false,1,XV-G1049,CONFIRMED
+Familia Sandoval Olvera,Padrinos,false,4,XV-G1050,CONFIRMED

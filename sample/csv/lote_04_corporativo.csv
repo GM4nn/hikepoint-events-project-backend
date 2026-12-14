@@ -1,66 +1,66 @@
-guest_name,label,is_graduate,party_size,code,rsvp_status,event_id
-Ing. Oscar Cárdenas,Ponente VIP,false,1,CORP-G0101,CONFIRMED,11111111-1111-4111-8111-111111111104
-Lic. Teresa Montoya,Prensa y Medios,false,2,CORP-G0102,CONFIRMED,11111111-1111-4111-8111-111111111104
-Mtro. Hugo Santillán,Directivo,false,1,CORP-G0103,PENDING,11111111-1111-4111-8111-111111111104
-Dra. Mónica Ochoa,Patrocinador,false,2,CORP-G0104,CONFIRMED,11111111-1111-4111-8111-111111111104
-Ing. Felipe Trevino,Proveedor Clave,false,1,CORP-G0105,CONFIRMED,11111111-1111-4111-8111-111111111104
-Lic. Adriana Esquivel,Logística,false,1,CORP-G0106,DECLINED,11111111-1111-4111-8111-111111111104
-C.P. Arturo Villalobos,Finanzas,false,1,CORP-G0107,CONFIRMED,11111111-1111-4111-8111-111111111104
-Ing. Lorena Domínguez,Ponente VIP,false,1,CORP-G0108,PENDING,11111111-1111-4111-8111-111111111104
-Lic. César Navarro,Prensa y Medios,false,2,CORP-G0109,CONFIRMED,11111111-1111-4111-8111-111111111104
-Mtra. Silvia Lozano,Directivo,false,1,CORP-G0110,CONFIRMED,11111111-1111-4111-8111-111111111104
-Ing. Octavio Duarte Franco,Ponente VIP,false,1,CORP-G1001,CONFIRMED,11111111-1111-4111-8111-111111111104
-Lic. Brenda Rangel Valencia,Prensa y Medios,false,1,CORP-G1002,PENDING,11111111-1111-4111-8111-111111111104
-Lic. Tania Serrano Téllez,Patrocinador,false,2,CORP-G1003,PENDING,11111111-1111-4111-8111-111111111104
-Tania Palacios Maldonado,Logística,false,1,CORP-G1004,CONFIRMED,11111111-1111-4111-8111-111111111104
-Mtro. Cristian Rangel Gallardo,Directivo,false,1,CORP-G1005,PENDING,11111111-1111-4111-8111-111111111104
-Lic. Gustavo Rangel Franco,Prensa y Medios,false,2,CORP-G1006,CONFIRMED,11111111-1111-4111-8111-111111111104
-Lic. Tania Orozco Maldonado,Patrocinador,false,2,CORP-G1007,PENDING,11111111-1111-4111-8111-111111111104
-Lic. Carlos Macías Gallardo,Patrocinador,false,2,CORP-G1008,CONFIRMED,11111111-1111-4111-8111-111111111104
-Lic. Yolanda Nieto Orozco,Prensa y Medios,false,1,CORP-G1009,PENDING,11111111-1111-4111-8111-111111111104
-Lic. Gustavo Ponce Olvera,Patrocinador,false,2,CORP-G1010,PENDING,11111111-1111-4111-8111-111111111104
-Mtro. Cristian Orozco Zamora,Directivo,false,2,CORP-G1011,CONFIRMED,11111111-1111-4111-8111-111111111104
-Lic. Helena Duarte Noriega,Prensa y Medios,false,2,CORP-G1012,PENDING,11111111-1111-4111-8111-111111111104
-Mtro. Brenda Sandoval Cervantes,Directivo,false,1,CORP-G1013,CONFIRMED,11111111-1111-4111-8111-111111111104
-Lic. Olivia Enríquez Arellano,Patrocinador,false,2,CORP-G1014,CONFIRMED,11111111-1111-4111-8111-111111111104
-Mtro. Octavio Duarte Orozco,Directivo,false,2,CORP-G1015,CONFIRMED,11111111-1111-4111-8111-111111111104
-Lic. Samuel Ibáñez Escobar,Prensa y Medios,false,1,CORP-G1016,CONFIRMED,11111111-1111-4111-8111-111111111104
-Yolanda Palacios Juárez,Logística,false,1,CORP-G1017,CONFIRMED,11111111-1111-4111-8111-111111111104
-Mtro. Gustavo Rivas Ibáñez,Directivo,false,2,CORP-G1018,PENDING,11111111-1111-4111-8111-111111111104
-Lic. Vanessa Sandoval Cervantes,Prensa y Medios,false,2,CORP-G1019,DECLINED,11111111-1111-4111-8111-111111111104
-Lic. Susana Lugo Aguirre,Prensa y Medios,false,2,CORP-G1020,CONFIRMED,11111111-1111-4111-8111-111111111104
-Mtro. Ivonne Valdés Lugo,Directivo,false,2,CORP-G1021,PENDING,11111111-1111-4111-8111-111111111104
-Ing. Úrsula Bautista Juárez,Ponente VIP,false,1,CORP-G1022,CONFIRMED,11111111-1111-4111-8111-111111111104
-Karina Valdés Ibáñez,Logística,false,1,CORP-G1023,PENDING,11111111-1111-4111-8111-111111111104
-Ing. Eduardo Aguirre Olvera,Ponente VIP,false,1,CORP-G1024,CONFIRMED,11111111-1111-4111-8111-111111111104
-Ing. Octavio Téllez Juárez,Ponente VIP,false,1,CORP-G1025,PENDING,11111111-1111-4111-8111-111111111104
-Mtro. Brenda Juárez Olvera,Directivo,false,1,CORP-G1026,PENDING,11111111-1111-4111-8111-111111111104
-Samuel Figueroa Rivas,Logística,false,1,CORP-G1027,CONFIRMED,11111111-1111-4111-8111-111111111104
-Lic. Emiliano Orozco Figueroa,Prensa y Medios,false,1,CORP-G1028,CONFIRMED,11111111-1111-4111-8111-111111111104
-Mtro. Ignacio Enríquez Palacios,Directivo,false,2,CORP-G1029,CONFIRMED,11111111-1111-4111-8111-111111111104
-Ing. Julieta Lugo Huerta,Ponente VIP,false,1,CORP-G1030,CONFIRMED,11111111-1111-4111-8111-111111111104
-Lic. Adrián Ponce Valencia,Prensa y Medios,false,1,CORP-G1031,PENDING,11111111-1111-4111-8111-111111111104
-Lic. Ulises Serrano Macías,Patrocinador,false,2,CORP-G1032,PENDING,11111111-1111-4111-8111-111111111104
-Mtro. Vanessa Franco Enríquez,Directivo,false,1,CORP-G1033,CONFIRMED,11111111-1111-4111-8111-111111111104
-Mtro. Carlos Barrera Zúñiga,Directivo,false,2,CORP-G1034,PENDING,11111111-1111-4111-8111-111111111104
-Ing. Ivonne Noriega Lugo,Ponente VIP,false,1,CORP-G1035,CONFIRMED,11111111-1111-4111-8111-111111111104
-Lic. Gerardo Ibáñez Zamora,Patrocinador,false,2,CORP-G1036,CONFIRMED,11111111-1111-4111-8111-111111111104
-Tomás Rivas Olvera,Logística,false,1,CORP-G1037,CONFIRMED,11111111-1111-4111-8111-111111111104
-Mtro. Tomás Rivas Delgado,Directivo,false,2,CORP-G1038,CONFIRMED,11111111-1111-4111-8111-111111111104
-Lic. Joaquín Duarte Zamora,Patrocinador,false,2,CORP-G1039,PENDING,11111111-1111-4111-8111-111111111104
-Mtro. Helena Olvera Macías,Directivo,false,2,CORP-G1040,CONFIRMED,11111111-1111-4111-8111-111111111104
-Mtro. Samuel Ibáñez Téllez,Directivo,false,1,CORP-G1041,PENDING,11111111-1111-4111-8111-111111111104
-Ing. Brenda Duarte Rivas,Ponente VIP,false,1,CORP-G1042,CONFIRMED,11111111-1111-4111-8111-111111111104
-Ing. Manuel Aguirre Cabrera,Ponente VIP,false,1,CORP-G1043,PENDING,11111111-1111-4111-8111-111111111104
-Ing. Rebeca Noriega Ponce,Ponente VIP,false,1,CORP-G1044,PENDING,11111111-1111-4111-8111-111111111104
-Carlos Figueroa Olvera,Logística,false,1,CORP-G1045,PENDING,11111111-1111-4111-8111-111111111104
-Lic. Carlos Gallardo Maldonado,Prensa y Medios,false,2,CORP-G1046,PENDING,11111111-1111-4111-8111-111111111104
-Ing. Úrsula Bautista Ibáñez,Ponente VIP,false,1,CORP-G1047,PENDING,11111111-1111-4111-8111-111111111104
-Lic. Vicente Enríquez Cabrera,Prensa y Medios,false,1,CORP-G1048,CONFIRMED,11111111-1111-4111-8111-111111111104
-Néstor Delgado Macías,Logística,false,1,CORP-G1049,PENDING,11111111-1111-4111-8111-111111111104
-Lic. Emiliano Serrano Duarte,Patrocinador,false,2,CORP-G1050,CONFIRMED,11111111-1111-4111-8111-111111111104
-Lic. Ulises Valencia Téllez,Patrocinador,false,2,CORP-G1051,CONFIRMED,11111111-1111-4111-8111-111111111104
-Lic. Fabiola Rivas Gallardo,Patrocinador,false,2,CORP-G1052,CONFIRMED,11111111-1111-4111-8111-111111111104
-Lic. Adrián Aguirre Franco,Prensa y Medios,false,1,CORP-G1053,PENDING,11111111-1111-4111-8111-111111111104
-Ing. Helena Figueroa Olvera,Ponente VIP,false,1,CORP-G1054,CONFIRMED,11111111-1111-4111-8111-111111111104
-Mtro. Emiliano Serrano Quintero,Directivo,false,1,CORP-G1055,DECLINED,11111111-1111-4111-8111-111111111104
+guest_name,label,is_graduate,party_size,code,rsvp_status
+Ing. Oscar Cárdenas,Ponente VIP,false,1,CORP-G0101,CONFIRMED
+Lic. Teresa Montoya,Prensa y Medios,false,2,CORP-G0102,CONFIRMED
+Mtro. Hugo Santillán,Directivo,false,1,CORP-G0103,PENDING
+Dra. Mónica Ochoa,Patrocinador,false,2,CORP-G0104,CONFIRMED
+Ing. Felipe Trevino,Proveedor Clave,false,1,CORP-G0105,CONFIRMED
+Lic. Adriana Esquivel,Logística,false,1,CORP-G0106,DECLINED
+C.P. Arturo Villalobos,Finanzas,false,1,CORP-G0107,CONFIRMED
+Ing. Lorena Domínguez,Ponente VIP,false,1,CORP-G0108,PENDING
+Lic. César Navarro,Prensa y Medios,false,2,CORP-G0109,CONFIRMED
+Mtra. Silvia Lozano,Directivo,false,1,CORP-G0110,CONFIRMED
+Ing. Octavio Duarte Franco,Ponente VIP,false,1,CORP-G1001,CONFIRMED
+Lic. Brenda Rangel Valencia,Prensa y Medios,false,1,CORP-G1002,PENDING
+Lic. Tania Serrano Téllez,Patrocinador,false,2,CORP-G1003,PENDING
+Tania Palacios Maldonado,Logística,false,1,CORP-G1004,CONFIRMED
+Mtro. Cristian Rangel Gallardo,Directivo,false,1,CORP-G1005,PENDING
+Lic. Gustavo Rangel Franco,Prensa y Medios,false,2,CORP-G1006,CONFIRMED
+Lic. Tania Orozco Maldonado,Patrocinador,false,2,CORP-G1007,PENDING
+Lic. Carlos Macías Gallardo,Patrocinador,false,2,CORP-G1008,CONFIRMED
+Lic. Yolanda Nieto Orozco,Prensa y Medios,false,1,CORP-G1009,PENDING
+Lic. Gustavo Ponce Olvera,Patrocinador,false,2,CORP-G1010,PENDING
+Mtro. Cristian Orozco Zamora,Directivo,false,2,CORP-G1011,CONFIRMED
+Lic. Helena Duarte Noriega,Prensa y Medios,false,2,CORP-G1012,PENDING
+Mtro. Brenda Sandoval Cervantes,Directivo,false,1,CORP-G1013,CONFIRMED
+Lic. Olivia Enríquez Arellano,Patrocinador,false,2,CORP-G1014,CONFIRMED
+Mtro. Octavio Duarte Orozco,Directivo,false,2,CORP-G1015,CONFIRMED
+Lic. Samuel Ibáñez Escobar,Prensa y Medios,false,1,CORP-G1016,CONFIRMED
+Yolanda Palacios Juárez,Logística,false,1,CORP-G1017,CONFIRMED
+Mtro. Gustavo Rivas Ibáñez,Directivo,false,2,CORP-G1018,PENDING
+Lic. Vanessa Sandoval Cervantes,Prensa y Medios,false,2,CORP-G1019,DECLINED
+Lic. Susana Lugo Aguirre,Prensa y Medios,false,2,CORP-G1020,CONFIRMED
+Mtro. Ivonne Valdés Lugo,Directivo,false,2,CORP-G1021,PENDING
+Ing. Úrsula Bautista Juárez,Ponente VIP,false,1,CORP-G1022,CONFIRMED
+Karina Valdés Ibáñez,Logística,false,1,CORP-G1023,PENDING
+Ing. Eduardo Aguirre Olvera,Ponente VIP,false,1,CORP-G1024,CONFIRMED
+Ing. Octavio Téllez Juárez,Ponente VIP,false,1,CORP-G1025,PENDING
+Mtro. Brenda Juárez Olvera,Directivo,false,1,CORP-G1026,PENDING
+Samuel Figueroa Rivas,Logística,false,1,CORP-G1027,CONFIRMED
+Lic. Emiliano Orozco Figueroa,Prensa y Medios,false,1,CORP-G1028,CONFIRMED
+Mtro. Ignacio Enríquez Palacios,Directivo,false,2,CORP-G1029,CONFIRMED
+Ing. Julieta Lugo Huerta,Ponente VIP,false,1,CORP-G1030,CONFIRMED
+Lic. Adrián Ponce Valencia,Prensa y Medios,false,1,CORP-G1031,PENDING
+Lic. Ulises Serrano Macías,Patrocinador,false,2,CORP-G1032,PENDING
+Mtro. Vanessa Franco Enríquez,Directivo,false,1,CORP-G1033,CONFIRMED
+Mtro. Carlos Barrera Zúñiga,Directivo,false,2,CORP-G1034,PENDING
+Ing. Ivonne Noriega Lugo,Ponente VIP,false,1,CORP-G1035,CONFIRMED
+Lic. Gerardo Ibáñez Zamora,Patrocinador,false,2,CORP-G1036,CONFIRMED
+Tomás Rivas Olvera,Logística,false,1,CORP-G1037,CONFIRMED
+Mtro. Tomás Rivas Delgado,Directivo,false,2,CORP-G1038,CONFIRMED
+Lic. Joaquín Duarte Zamora,Patrocinador,false,2,CORP-G1039,PENDING
+Mtro. Helena Olvera Macías,Directivo,false,2,CORP-G1040,CONFIRMED
+Mtro. Samuel Ibáñez Téllez,Directivo,false,1,CORP-G1041,PENDING
+Ing. Brenda Duarte Rivas,Ponente VIP,false,1,CORP-G1042,CONFIRMED
+Ing. Manuel Aguirre Cabrera,Ponente VIP,false,1,CORP-G1043,PENDING
+Ing. Rebeca Noriega Ponce,Ponente VIP,false,1,CORP-G1044,PENDING
+Carlos Figueroa Olvera,Logística,false,1,CORP-G1045,PENDING
+Lic. Carlos Gallardo Maldonado,Prensa y Medios,false,2,CORP-G1046,PENDING
+Ing. Úrsula Bautista Ibáñez,Ponente VIP,false,1,CORP-G1047,PENDING
+Lic. Vicente Enríquez Cabrera,Prensa y Medios,false,1,CORP-G1048,CONFIRMED
+Néstor Delgado Macías,Logística,false,1,CORP-G1049,PENDING
+Lic. Emiliano Serrano Duarte,Patrocinador,false,2,CORP-G1050,CONFIRMED
+Lic. Ulises Valencia Téllez,Patrocinador,false,2,CORP-G1051,CONFIRMED
+Lic. Fabiola Rivas Gallardo,Patrocinador,false,2,CORP-G1052,CONFIRMED
+Lic. Adrián Aguirre Franco,Prensa y Medios,false,1,CORP-G1053,PENDING
+Ing. Helena Figueroa Olvera,Ponente VIP,false,1,CORP-G1054,CONFIRMED
+Mtro. Emiliano Serrano Quintero,Directivo,false,1,CORP-G1055,DECLINED

@@ -1,111 +1,111 @@
-guest_name,label,is_graduate,party_size,code,rsvp_status,event_id
-Familia Chávez Soto,Familia Novia,false,5,BSA-G0401,CONFIRMED,11111111-1111-4111-8111-111111111101
-Lic. Andrés Mora,Amigos Universidad,false,2,BSA-G0402,CONFIRMED,11111111-1111-4111-8111-111111111101
-Sofía Delgado Ruiz,Amigas Novia,false,1,BSA-G0403,PENDING,11111111-1111-4111-8111-111111111101
-Familia Campos Vega,Primos Novio,false,4,BSA-G0404,CONFIRMED,11111111-1111-4111-8111-111111111101
-Ing. David Navarro,Compañeros Trabajo,false,2,BSA-G0405,DECLINED,11111111-1111-4111-8111-111111111101
-Gabriela Ortiz Peña,Amigas Infancia,false,2,BSA-G0406,CONFIRMED,11111111-1111-4111-8111-111111111101
-Familia Espinoza Gil,Vecinos,false,3,BSA-G0407,PENDING,11111111-1111-4111-8111-111111111101
-Dr. Fernando Acosta,Amigos Novio,false,2,BSA-G0408,CONFIRMED,11111111-1111-4111-8111-111111111101
-Mariana Bernal Cruz,Padrinos,false,2,BSA-G0409,CONFIRMED,11111111-1111-4111-8111-111111111101
-Familia Rojas Luna,Tíos Novio,false,4,BSA-G0410,PENDING,11111111-1111-4111-8111-111111111101
-Familia Guerrero Figueroa,Familia Novio,false,3,BSA-G1159,PENDING,11111111-1111-4111-8111-111111111101
-Cristian Rivas Téllez,Amigas Novia,false,2,BSA-G1160,CONFIRMED,11111111-1111-4111-8111-111111111101
-Ramiro Guerrero Duarte,Padrinos,false,2,BSA-G1161,CONFIRMED,11111111-1111-4111-8111-111111111101
-Familia Rivas Hidalgo,Familia Novio,false,3,BSA-G1162,PENDING,11111111-1111-4111-8111-111111111101
-Karina Gallardo Nieto,Amigas Novia,false,2,BSA-G1163,PENDING,11111111-1111-4111-8111-111111111101
-Familia Rivas Huerta,Familia Novio,false,3,BSA-G1164,CONFIRMED,11111111-1111-4111-8111-111111111101
-Olivia Hidalgo Noriega,Compañeros Trabajo,false,1,BSA-G1165,PENDING,11111111-1111-4111-8111-111111111101
-Ignacio Escobar Guerrero,Compañeros Trabajo,false,1,BSA-G1166,PENDING,11111111-1111-4111-8111-111111111101
-Frida Noriega Gallardo,Compañeros Trabajo,false,2,BSA-G1167,CONFIRMED,11111111-1111-4111-8111-111111111101
-Familia Serrano Lugo,Familia Novio,false,3,BSA-G1168,CONFIRMED,11111111-1111-4111-8111-111111111101
-Familia Zúñiga Delgado,Vecinos,false,3,BSA-G1169,CONFIRMED,11111111-1111-4111-8111-111111111101
-Pedro Cabrera Aguirre,Amigas Novia,false,1,BSA-G1170,CONFIRMED,11111111-1111-4111-8111-111111111101
-Familia Ibáñez Franco,Familia Novia,false,3,BSA-G1171,PENDING,11111111-1111-4111-8111-111111111101
-Familia Nieto Serrano,Vecinos,false,2,BSA-G1172,DECLINED,11111111-1111-4111-8111-111111111101
-Familia Arellano Lara,Vecinos,false,3,BSA-G1173,PENDING,11111111-1111-4111-8111-111111111101
-Helena Aguirre Rangel,Amigas Novia,false,1,BSA-G1174,CONFIRMED,11111111-1111-4111-8111-111111111101
-Ivonne Orozco Arellano,Compañeros Trabajo,false,1,BSA-G1175,PENDING,11111111-1111-4111-8111-111111111101
-Miriam Gallardo Arellano,Amigas Novia,false,2,BSA-G1176,PENDING,11111111-1111-4111-8111-111111111101
-Familia Cabrera Quintero,Familia Novia,false,4,BSA-G1177,CONFIRMED,11111111-1111-4111-8111-111111111101
-Olivia Guerrero Barrera,Compañeros Trabajo,false,2,BSA-G1178,CONFIRMED,11111111-1111-4111-8111-111111111101
-Familia Macías Hidalgo,Familia Novia,false,3,BSA-G1179,PENDING,11111111-1111-4111-8111-111111111101
-Familia Juárez Rivas,Familia Novio,false,4,BSA-G1180,PENDING,11111111-1111-4111-8111-111111111101
-Olivia Cervantes Juárez,Compañeros Trabajo,false,2,BSA-G1181,CONFIRMED,11111111-1111-4111-8111-111111111101
-Adrián Sandoval Guerrero,Compañeros Trabajo,false,1,BSA-G1182,CONFIRMED,11111111-1111-4111-8111-111111111101
-Familia Macías Noriega,Familia Novio,false,4,BSA-G1183,PENDING,11111111-1111-4111-8111-111111111101
-Familia Cabrera Escobar,Vecinos,false,2,BSA-G1184,PENDING,11111111-1111-4111-8111-111111111101
-Gustavo Valencia Duarte,Compañeros Trabajo,false,1,BSA-G1185,PENDING,11111111-1111-4111-8111-111111111101
-Rebeca Duarte Palacios,Amigos Novio,false,1,BSA-G1186,CONFIRMED,11111111-1111-4111-8111-111111111101
-Ignacio Olvera Urbina,Padrinos,false,2,BSA-G1187,CONFIRMED,11111111-1111-4111-8111-111111111101
-Familia Bautista Huerta,Vecinos,false,3,BSA-G1188,CONFIRMED,11111111-1111-4111-8111-111111111101
-Adrián Arellano Valdés,Amigos Novio,false,2,BSA-G1189,CONFIRMED,11111111-1111-4111-8111-111111111101
-Pilar Palacios Barrera,Amigas Novia,false,2,BSA-G1190,PENDING,11111111-1111-4111-8111-111111111101
-Ulises Cabrera Juárez,Padrinos,false,2,BSA-G1191,CONFIRMED,11111111-1111-4111-8111-111111111101
-Ramiro Escobar Noriega,Amigas Novia,false,2,BSA-G1192,CONFIRMED,11111111-1111-4111-8111-111111111101
-Carlos Téllez Ibáñez,Padrinos,false,2,BSA-G1193,PENDING,11111111-1111-4111-8111-111111111101
-Familia Franco Serrano,Vecinos,false,4,BSA-G1194,CONFIRMED,11111111-1111-4111-8111-111111111101
-Familia Tapia Quintero,Vecinos,false,2,BSA-G1195,PENDING,11111111-1111-4111-8111-111111111101
-Joaquín Zamora Bautista,Amigas Novia,false,1,BSA-G1196,CONFIRMED,11111111-1111-4111-8111-111111111101
-Daniela Duarte Zamora,Padrinos,false,2,BSA-G1197,PENDING,11111111-1111-4111-8111-111111111101
-Familia Bautista Quintero,Vecinos,false,2,BSA-G1198,DECLINED,11111111-1111-4111-8111-111111111101
-Familia Ibáñez Olvera,Familia Novio,false,3,BSA-G1199,PENDING,11111111-1111-4111-8111-111111111101
-Emiliano Huerta Duarte,Compañeros Trabajo,false,2,BSA-G1200,CONFIRMED,11111111-1111-4111-8111-111111111101
-Eduardo Lara Téllez,Amigas Novia,false,1,BSA-G1201,CONFIRMED,11111111-1111-4111-8111-111111111101
-Miriam Rangel Serrano,Amigas Novia,false,2,BSA-G1202,CONFIRMED,11111111-1111-4111-8111-111111111101
-Familia Téllez Figueroa,Familia Novio,false,5,BSA-G1203,CONFIRMED,11111111-1111-4111-8111-111111111101
-Yolanda Arellano Huerta,Padrinos,false,2,BSA-G1204,PENDING,11111111-1111-4111-8111-111111111101
-Familia Macías Valdés,Familia Novia,false,3,BSA-G1205,CONFIRMED,11111111-1111-4111-8111-111111111101
-Kevin Ponce Barrera,Amigas Novia,false,2,BSA-G1206,CONFIRMED,11111111-1111-4111-8111-111111111101
-Familia Olvera Delgado,Familia Novia,false,4,BSA-G1207,CONFIRMED,11111111-1111-4111-8111-111111111101
-Tania Tapia Noriega,Padrinos,false,2,BSA-G1208,CONFIRMED,11111111-1111-4111-8111-111111111101
-Pedro Delgado Ibáñez,Compañeros Trabajo,false,1,BSA-G1209,CONFIRMED,11111111-1111-4111-8111-111111111101
-Familia Serrano Zamora,Vecinos,false,4,BSA-G1210,CONFIRMED,11111111-1111-4111-8111-111111111101
-Familia Sandoval Ponce,Familia Novio,false,5,BSA-G1211,PENDING,11111111-1111-4111-8111-111111111101
-Nayeli Valdés Barrera,Compañeros Trabajo,false,2,BSA-G1212,CONFIRMED,11111111-1111-4111-8111-111111111101
-Brenda Barrera Macías,Compañeros Trabajo,false,2,BSA-G1213,CONFIRMED,11111111-1111-4111-8111-111111111101
-Familia Enríquez Cabrera,Vecinos,false,2,BSA-G1214,PENDING,11111111-1111-4111-8111-111111111101
-Brenda Macías Valencia,Amigas Novia,false,2,BSA-G1215,DECLINED,11111111-1111-4111-8111-111111111101
-Familia Valdés Serrano,Vecinos,false,4,BSA-G1216,DECLINED,11111111-1111-4111-8111-111111111101
-Familia Enríquez Zúñiga,Familia Novia,false,5,BSA-G1217,PENDING,11111111-1111-4111-8111-111111111101
-Beatriz Lara Figueroa,Amigas Novia,false,1,BSA-G1218,CONFIRMED,11111111-1111-4111-8111-111111111101
-Zacarías Figueroa Arellano,Padrinos,false,2,BSA-G1219,CONFIRMED,11111111-1111-4111-8111-111111111101
-Julieta Téllez Rivas,Compañeros Trabajo,false,2,BSA-G1220,CONFIRMED,11111111-1111-4111-8111-111111111101
-Carlos Rangel Lugo,Padrinos,false,2,BSA-G1221,PENDING,11111111-1111-4111-8111-111111111101
-Susana Huerta Rivas,Padrinos,false,2,BSA-G1222,CONFIRMED,11111111-1111-4111-8111-111111111101
-Adrián Ibáñez Rangel,Amigas Novia,false,2,BSA-G1223,CONFIRMED,11111111-1111-4111-8111-111111111101
-Familia Bautista Juárez,Vecinos,false,4,BSA-G1224,CONFIRMED,11111111-1111-4111-8111-111111111101
-Familia Zúñiga Ibáñez,Vecinos,false,2,BSA-G1225,CONFIRMED,11111111-1111-4111-8111-111111111101
-Leticia Olvera Rivas,Padrinos,false,2,BSA-G1226,DECLINED,11111111-1111-4111-8111-111111111101
-Kevin Juárez Maldonado,Amigas Novia,false,1,BSA-G1227,CONFIRMED,11111111-1111-4111-8111-111111111101
-Ivonne Quintero Guerrero,Compañeros Trabajo,false,1,BSA-G1228,PENDING,11111111-1111-4111-8111-111111111101
-Nayeli Cervantes Huerta,Amigas Novia,false,2,BSA-G1229,PENDING,11111111-1111-4111-8111-111111111101
-Familia Arellano Delgado,Familia Novia,false,3,BSA-G1230,CONFIRMED,11111111-1111-4111-8111-111111111101
-Beatriz Cervantes Palacios,Amigos Novio,false,2,BSA-G1231,CONFIRMED,11111111-1111-4111-8111-111111111101
-Octavio Franco Quintero,Compañeros Trabajo,false,2,BSA-G1232,CONFIRMED,11111111-1111-4111-8111-111111111101
-Familia Franco Sandoval,Vecinos,false,3,BSA-G1233,PENDING,11111111-1111-4111-8111-111111111101
-Kevin Olvera Serrano,Amigos Novio,false,2,BSA-G1234,PENDING,11111111-1111-4111-8111-111111111101
-Familia Sandoval Ibáñez,Vecinos,false,3,BSA-G1235,CONFIRMED,11111111-1111-4111-8111-111111111101
-Pilar Aguirre Macías,Amigas Novia,false,1,BSA-G1236,CONFIRMED,11111111-1111-4111-8111-111111111101
-Nayeli Valencia Guerrero,Padrinos,false,2,BSA-G1237,PENDING,11111111-1111-4111-8111-111111111101
-Familia Bautista Cabrera,Familia Novio,false,4,BSA-G1238,CONFIRMED,11111111-1111-4111-8111-111111111101
-Familia Ibáñez Urbina,Vecinos,false,4,BSA-G1239,CONFIRMED,11111111-1111-4111-8111-111111111101
-Familia Juárez Aguirre,Familia Novia,false,3,BSA-G1240,DECLINED,11111111-1111-4111-8111-111111111101
-Familia Noriega Arellano,Familia Novio,false,3,BSA-G1241,PENDING,11111111-1111-4111-8111-111111111101
-Cristian Duarte Figueroa,Amigos Novio,false,2,BSA-G1242,PENDING,11111111-1111-4111-8111-111111111101
-Carlos Duarte Zamora,Compañeros Trabajo,false,1,BSA-G1243,CONFIRMED,11111111-1111-4111-8111-111111111101
-Ignacio Aguirre Cabrera,Compañeros Trabajo,false,1,BSA-G1244,CONFIRMED,11111111-1111-4111-8111-111111111101
-Daniela Gallardo Barrera,Compañeros Trabajo,false,2,BSA-G1245,CONFIRMED,11111111-1111-4111-8111-111111111101
-Familia Hidalgo Macías,Familia Novia,false,3,BSA-G1246,CONFIRMED,11111111-1111-4111-8111-111111111101
-Familia Maldonado Palacios,Familia Novia,false,5,BSA-G1247,CONFIRMED,11111111-1111-4111-8111-111111111101
-Helena Ponce Noriega,Compañeros Trabajo,false,2,BSA-G1248,PENDING,11111111-1111-4111-8111-111111111101
-Familia Arellano Olvera,Familia Novia,false,3,BSA-G1249,PENDING,11111111-1111-4111-8111-111111111101
-Ramiro Maldonado Aguirre,Amigas Novia,false,2,BSA-G1250,CONFIRMED,11111111-1111-4111-8111-111111111101
-Familia Nieto Noriega,Familia Novia,false,3,BSA-G1251,CONFIRMED,11111111-1111-4111-8111-111111111101
-Adrián Bautista Sandoval,Padrinos,false,2,BSA-G1252,PENDING,11111111-1111-4111-8111-111111111101
-Tomás Huerta Ponce,Compañeros Trabajo,false,2,BSA-G1253,PENDING,11111111-1111-4111-8111-111111111101
-Familia Sandoval Duarte,Vecinos,false,3,BSA-G1254,CONFIRMED,11111111-1111-4111-8111-111111111101
-Armando Cervantes Juárez,Amigos Novio,false,2,BSA-G1255,PENDING,11111111-1111-4111-8111-111111111101
-Familia Quintero Valencia,Vecinos,false,4,BSA-G1256,DECLINED,11111111-1111-4111-8111-111111111101
-Pilar Zúñiga Cervantes,Amigas Novia,false,1,BSA-G1257,PENDING,11111111-1111-4111-8111-111111111101
-Familia Zúñiga Cabrera,Familia Novia,false,5,BSA-G1258,CONFIRMED,11111111-1111-4111-8111-111111111101
+guest_name,label,is_graduate,party_size,code,rsvp_status
+Familia Chávez Soto,Familia Novia,false,5,BSA-G0401,CONFIRMED
+Lic. Andrés Mora,Amigos Universidad,false,2,BSA-G0402,CONFIRMED
+Sofía Delgado Ruiz,Amigas Novia,false,1,BSA-G0403,PENDING
+Familia Campos Vega,Primos Novio,false,4,BSA-G0404,CONFIRMED
+Ing. David Navarro,Compañeros Trabajo,false,2,BSA-G0405,DECLINED
+Gabriela Ortiz Peña,Amigas Infancia,false,2,BSA-G0406,CONFIRMED
+Familia Espinoza Gil,Vecinos,false,3,BSA-G0407,PENDING
+Dr. Fernando Acosta,Amigos Novio,false,2,BSA-G0408,CONFIRMED
+Mariana Bernal Cruz,Padrinos,false,2,BSA-G0409,CONFIRMED
+Familia Rojas Luna,Tíos Novio,false,4,BSA-G0410,PENDING
+Familia Guerrero Figueroa,Familia Novio,false,3,BSA-G1159,PENDING
+Cristian Rivas Téllez,Amigas Novia,false,2,BSA-G1160,CONFIRMED
+Ramiro Guerrero Duarte,Padrinos,false,2,BSA-G1161,CONFIRMED
+Familia Rivas Hidalgo,Familia Novio,false,3,BSA-G1162,PENDING
+Karina Gallardo Nieto,Amigas Novia,false,2,BSA-G1163,PENDING
+Familia Rivas Huerta,Familia Novio,false,3,BSA-G1164,CONFIRMED
+Olivia Hidalgo Noriega,Compañeros Trabajo,false,1,BSA-G1165,PENDING
+Ignacio Escobar Guerrero,Compañeros Trabajo,false,1,BSA-G1166,PENDING
+Frida Noriega Gallardo,Compañeros Trabajo,false,2,BSA-G1167,CONFIRMED
+Familia Serrano Lugo,Familia Novio,false,3,BSA-G1168,CONFIRMED
+Familia Zúñiga Delgado,Vecinos,false,3,BSA-G1169,CONFIRMED
+Pedro Cabrera Aguirre,Amigas Novia,false,1,BSA-G1170,CONFIRMED
+Familia Ibáñez Franco,Familia Novia,false,3,BSA-G1171,PENDING
+Familia Nieto Serrano,Vecinos,false,2,BSA-G1172,DECLINED
+Familia Arellano Lara,Vecinos,false,3,BSA-G1173,PENDING
+Helena Aguirre Rangel,Amigas Novia,false,1,BSA-G1174,CONFIRMED
+Ivonne Orozco Arellano,Compañeros Trabajo,false,1,BSA-G1175,PENDING
+Miriam Gallardo Arellano,Amigas Novia,false,2,BSA-G1176,PENDING
+Familia Cabrera Quintero,Familia Novia,false,4,BSA-G1177,CONFIRMED
+Olivia Guerrero Barrera,Compañeros Trabajo,false,2,BSA-G1178,CONFIRMED
+Familia Macías Hidalgo,Familia Novia,false,3,BSA-G1179,PENDING
+Familia Juárez Rivas,Familia Novio,false,4,BSA-G1180,PENDING
+Olivia Cervantes Juárez,Compañeros Trabajo,false,2,BSA-G1181,CONFIRMED
+Adrián Sandoval Guerrero,Compañeros Trabajo,false,1,BSA-G1182,CONFIRMED
+Familia Macías Noriega,Familia Novio,false,4,BSA-G1183,PENDING
+Familia Cabrera Escobar,Vecinos,false,2,BSA-G1184,PENDING
+Gustavo Valencia Duarte,Compañeros Trabajo,false,1,BSA-G1185,PENDING
+Rebeca Duarte Palacios,Amigos Novio,false,1,BSA-G1186,CONFIRMED
+Ignacio Olvera Urbina,Padrinos,false,2,BSA-G1187,CONFIRMED
+Familia Bautista Huerta,Vecinos,false,3,BSA-G1188,CONFIRMED
+Adrián Arellano Valdés,Amigos Novio,false,2,BSA-G1189,CONFIRMED
+Pilar Palacios Barrera,Amigas Novia,false,2,BSA-G1190,PENDING
+Ulises Cabrera Juárez,Padrinos,false,2,BSA-G1191,CONFIRMED
+Ramiro Escobar Noriega,Amigas Novia,false,2,BSA-G1192,CONFIRMED
+Carlos Téllez Ibáñez,Padrinos,false,2,BSA-G1193,PENDING
+Familia Franco Serrano,Vecinos,false,4,BSA-G1194,CONFIRMED
+Familia Tapia Quintero,Vecinos,false,2,BSA-G1195,PENDING
+Joaquín Zamora Bautista,Amigas Novia,false,1,BSA-G1196,CONFIRMED
+Daniela Duarte Zamora,Padrinos,false,2,BSA-G1197,PENDING
+Familia Bautista Quintero,Vecinos,false,2,BSA-G1198,DECLINED
+Familia Ibáñez Olvera,Familia Novio,false,3,BSA-G1199,PENDING
+Emiliano Huerta Duarte,Compañeros Trabajo,false,2,BSA-G1200,CONFIRMED
+Eduardo Lara Téllez,Amigas Novia,false,1,BSA-G1201,CONFIRMED
+Miriam Rangel Serrano,Amigas Novia,false,2,BSA-G1202,CONFIRMED
+Familia Téllez Figueroa,Familia Novio,false,5,BSA-G1203,CONFIRMED
+Yolanda Arellano Huerta,Padrinos,false,2,BSA-G1204,PENDING
+Familia Macías Valdés,Familia Novia,false,3,BSA-G1205,CONFIRMED
+Kevin Ponce Barrera,Amigas Novia,false,2,BSA-G1206,CONFIRMED
+Familia Olvera Delgado,Familia Novia,false,4,BSA-G1207,CONFIRMED
+Tania Tapia Noriega,Padrinos,false,2,BSA-G1208,CONFIRMED
+Pedro Delgado Ibáñez,Compañeros Trabajo,false,1,BSA-G1209,CONFIRMED
+Familia Serrano Zamora,Vecinos,false,4,BSA-G1210,CONFIRMED
+Familia Sandoval Ponce,Familia Novio,false,5,BSA-G1211,PENDING
+Nayeli Valdés Barrera,Compañeros Trabajo,false,2,BSA-G1212,CONFIRMED
+Brenda Barrera Macías,Compañeros Trabajo,false,2,BSA-G1213,CONFIRMED
+Familia Enríquez Cabrera,Vecinos,false,2,BSA-G1214,PENDING
+Brenda Macías Valencia,Amigas Novia,false,2,BSA-G1215,DECLINED
+Familia Valdés Serrano,Vecinos,false,4,BSA-G1216,DECLINED
+Familia Enríquez Zúñiga,Familia Novia,false,5,BSA-G1217,PENDING
+Beatriz Lara Figueroa,Amigas Novia,false,1,BSA-G1218,CONFIRMED
+Zacarías Figueroa Arellano,Padrinos,false,2,BSA-G1219,CONFIRMED
+Julieta Téllez Rivas,Compañeros Trabajo,false,2,BSA-G1220,CONFIRMED
+Carlos Rangel Lugo,Padrinos,false,2,BSA-G1221,PENDING
+Susana Huerta Rivas,Padrinos,false,2,BSA-G1222,CONFIRMED
+Adrián Ibáñez Rangel,Amigas Novia,false,2,BSA-G1223,CONFIRMED
+Familia Bautista Juárez,Vecinos,false,4,BSA-G1224,CONFIRMED
+Familia Zúñiga Ibáñez,Vecinos,false,2,BSA-G1225,CONFIRMED
+Leticia Olvera Rivas,Padrinos,false,2,BSA-G1226,DECLINED
+Kevin Juárez Maldonado,Amigas Novia,false,1,BSA-G1227,CONFIRMED
+Ivonne Quintero Guerrero,Compañeros Trabajo,false,1,BSA-G1228,PENDING
+Nayeli Cervantes Huerta,Amigas Novia,false,2,BSA-G1229,PENDING
+Familia Arellano Delgado,Familia Novia,false,3,BSA-G1230,CONFIRMED
+Beatriz Cervantes Palacios,Amigos Novio,false,2,BSA-G1231,CONFIRMED
+Octavio Franco Quintero,Compañeros Trabajo,false,2,BSA-G1232,CONFIRMED
+Familia Franco Sandoval,Vecinos,false,3,BSA-G1233,PENDING
+Kevin Olvera Serrano,Amigos Novio,false,2,BSA-G1234,PENDING
+Familia Sandoval Ibáñez,Vecinos,false,3,BSA-G1235,CONFIRMED
+Pilar Aguirre Macías,Amigas Novia,false,1,BSA-G1236,CONFIRMED
+Nayeli Valencia Guerrero,Padrinos,false,2,BSA-G1237,PENDING
+Familia Bautista Cabrera,Familia Novio,false,4,BSA-G1238,CONFIRMED
+Familia Ibáñez Urbina,Vecinos,false,4,BSA-G1239,CONFIRMED
+Familia Juárez Aguirre,Familia Novia,false,3,BSA-G1240,DECLINED
+Familia Noriega Arellano,Familia Novio,false,3,BSA-G1241,PENDING
+Cristian Duarte Figueroa,Amigos Novio,false,2,BSA-G1242,PENDING
+Carlos Duarte Zamora,Compañeros Trabajo,false,1,BSA-G1243,CONFIRMED
+Ignacio Aguirre Cabrera,Compañeros Trabajo,false,1,BSA-G1244,CONFIRMED
+Daniela Gallardo Barrera,Compañeros Trabajo,false,2,BSA-G1245,CONFIRMED
+Familia Hidalgo Macías,Familia Novia,false,3,BSA-G1246,CONFIRMED
+Familia Maldonado Palacios,Familia Novia,false,5,BSA-G1247,CONFIRMED
+Helena Ponce Noriega,Compañeros Trabajo,false,2,BSA-G1248,PENDING
+Familia Arellano Olvera,Familia Novia,false,3,BSA-G1249,PENDING
+Ramiro Maldonado Aguirre,Amigas Novia,false,2,BSA-G1250,CONFIRMED
+Familia Nieto Noriega,Familia Novia,false,3,BSA-G1251,CONFIRMED
+Adrián Bautista Sandoval,Padrinos,false,2,BSA-G1252,PENDING
+Tomás Huerta Ponce,Compañeros Trabajo,false,2,BSA-G1253,PENDING
+Familia Sandoval Duarte,Vecinos,false,3,BSA-G1254,CONFIRMED
+Armando Cervantes Juárez,Amigos Novio,false,2,BSA-G1255,PENDING
+Familia Quintero Valencia,Vecinos,false,4,BSA-G1256,DECLINED
+Pilar Zúñiga Cervantes,Amigas Novia,false,1,BSA-G1257,PENDING
+Familia Zúñiga Cabrera,Familia Novia,false,5,BSA-G1258,CONFIRMED
