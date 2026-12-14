@@ -4,6 +4,8 @@ import io
 from rest_framework import serializers
 from django.core.validators import FileExtensionValidator
 from .models import Guest, GuestTicket
+from core.utils import validate_guest_file
+
 
 REQUIRED_HEADERS = ["guest_name", "party_size", "code"]
 
@@ -29,18 +31,16 @@ class FileUploadSerializer(serializers.Serializer):
     event_code = serializers.CharField(max_length=8)
 
     def validate_file(self, value):
+        
         if value.size == 0:
             raise serializers.ValidationError("El archivo está vacío.")
 
-        try:
-            text = value.read().decode("utf-8-sig")
-        except UnicodeDecodeError:
-            raise serializers.ValidationError("El archivo está dañado o no está en UTF-8.")
-        finally:
-            value.seek(0)  # se vuelve al inicio para poder subirlo a S3
+        content = value.read()
+        value.seek(0)
 
-        headers = next(csv.reader(io.StringIO(text)), [])
-        missing = [name for name in REQUIRED_HEADERS if name not in headers]
-        if missing:
-            raise serializers.ValidationError(f"Faltan encabezados: {', '.join(missing)}")
+        error = validate_guest_file(value.name, content)
+
+        if error:
+            raise serializers.ValidationError(error)
+            
         return value

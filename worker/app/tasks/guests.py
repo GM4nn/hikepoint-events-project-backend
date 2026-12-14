@@ -1,4 +1,3 @@
-import io
 import json
 import time
 from celery import group, shared_task
@@ -11,8 +10,7 @@ from services.database import get_database
 from core.utils import generate_code, parse_csv_bytes
 from core.guest_parsers import GuestConverter
 from services.app_redis import redis_client
-
-import pandas as pd
+from core.utils import generate_code, parse_rows
 
 logger = get_task_logger(__name__)
 
@@ -43,15 +41,8 @@ def processing_file(self, key, event_code):
     raw_bytes: bytes = s3_storage.download(key)
     logger.info("[FILE] Download successfull %s bytes", len(raw_bytes))
     
-    rows: list[dict[str, str]] = parse_csv_bytes(raw_bytes)
-    
-    rows: list[dict[str, str]] = parse_csv_bytes(raw_bytes)
-    
-    for idx, r in enumerate(rows, start=2):
-        r["_row"] = idx
-
-    df = pd.read_csv(io.BytesIO(raw_bytes), encoding="utf-8-sig")
-    logger.info("[FILE] PREVIEW:\n%s", df.head().to_string())
+    rows = parse_rows(key, raw_bytes)
+    logger.info("[FILE] %s ROWS. PREVIEW: %s", len(rows), rows[:3])
 
     batchs = [rows[i:i + BATCH] for i in range(0, len(rows), BATCH)]
     ids = [f"{self.request.id}:{n}" for n in range(len(batchs))]
