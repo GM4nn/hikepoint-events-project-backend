@@ -10,6 +10,15 @@ Frontend: [hikepoint-events-project-frontend](https://github.com/GM4nn/hikepoint
 - Valida cada fila, inserta las correctas y reporta las rechazadas con su motivo.
 - Publica el avance de cada lote por Server-Sent Events (SSE).
 
+## Arquitectura
+
+Despliegue en la nube: el frontend en Vercel y el backend en AWS (EKS, S3 y ECR).
+
+- Frontend: https://hikepoint-events-project-frontend-554kkhe69.vercel.app
+- API: http://a5403354b006d49a283d19da6644742e-2026803430.us-east-2.elb.amazonaws.com:8000/docs
+
+![Diagrama de arquitectura](arquitectura.png)
+
 ## Levantar en local
 
 ### Requisitos
